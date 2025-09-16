@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tutoring Schedule</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 30px;
+        }
+        .time-slot {
+            margin-bottom: 30px;
+            border: 2px solid #3498db;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        .time-slot-header {
+            background-color: #3498db;
+            color: white;
+            padding: 15px;
+            font-size: 18px;
+            font-weight: bold;
+            text-align: center;
+        }
+        .tutors-container {
+            padding: 15px;
+        }
+        .tutor-card {
+            background-color: #ecf0f1;
+            border-radius: 5px;
+            padding: 12px;
+            margin-bottom: 10px;
+            border-left: 4px solid #e74c3c;
+        }
+        .tutor-name {
+            font-weight: bold;
+            color: #2c3e50;
+            font-size: 16px;
+        }
+        .tutor-email {
+            color: #7f8c8d;
+            font-size: 14px;
+            margin: 3px 0;
+        }
+        .tutor-subjects {
+            color: #27ae60;
+            font-size: 14px;
+            font-style: italic;
+        }
+        .no-tutors {
+            text-align: center;
+            color: #7f8c8d;
+            font-style: italic;
+            padding: 20px;
+        }
+        .summary {
+            background-color: #f8f9fa;
+            border-radius: 5px;
+            padding: 15px;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Tutoring Schedule - Wednesday & Thursday Evenings</h1>
+        
+        <div class="summary">
+            <strong>Schedule Overview:</strong> Tutors assigned to 1-hour time slots based on their availability
+            <br><strong>Time Range:</strong> 1900-2100 (7:00 PM - 9:00 PM)
+            <br><strong>Days:</strong> Wednesday and Thursday
+        </div>
+
+        <div class="time-slot">
+            <div class="time-slot-header">Wednesday 1900-2000 (7:00 PM - 8:00 PM)</div>
+            <div class="tutors-container">
+                <div class="tutor-card">
+                    <div class="tutor-name">Lauren Sulte</div>
+                    <div class="tutor-email">m276258@usna.edu</div>
+                    <div class="tutor-subjects">Subjects: Math, Chemistry, MechE classes</div>
+                </div>
+                <div class="tutor-card">
+                    <div class="tutor-name">Georgia Yang</div>
+                    <div class="tutor-email">m277050@usna.edu</div>
+                    <div class="tutor-subjects">Subjects: EE, Chemistry, Arabic</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="time-slot">
+            <div class="time-slot-header">Wednesday 2000-2100 (8:00 PM - 9:00 PM)</div>
+            <div class="tutors-container">
+                <div class="tutor-card">
+                    <div class="tutor-name">Lainey Feighery</div>
+                    <div class="tutor-email">m261944@usna.edu</div>
+                    <div class="tutor-subjects">Subjects: Chinese, Data Science</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="time-slot">
+            <div class="time-slot-header">Thursday 1900-2000 (7:00 PM - 8:00 PM)</div>
+            <div class="tutors-container">
+                <div class="tutor-card">
+                    <div class="tutor-name">Robin Bae</div>
+                    <div class="tutor-email">m260288@usna.edu</div>
+                    <div class="tutor-subjects">Subjects: Calculus, Physics 1</div>
+                </div>
+                <div class="tutor-card">
+                    <div class="tutor-name">Aidan Black</div>
+                    <div class="tutor-email">m270522@usna.edu</div>
+                    <div class="tutor-subjects">Subjects: Humanities classes and writing essays</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="time-slot">
+            <div class="time-slot-header">Thursday 2000-2100 (8:00 PM - 9:00 PM)</div>
+            <div class="tutors-container">
+                <div class="no-tutors">No tutors assigned to this slot</div>
+            </div>
+        </div>
+
+        <div style="margin-top: 30px; padding: 15px; background-color: #fff3cd; border-radius: 5px; border-left: 4px solid #ffc107;">
+            <strong>Notes:</strong>
+            <ul>
+               
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
